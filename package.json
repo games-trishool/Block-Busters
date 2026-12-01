@@ -1,0 +1,17 @@
+{
+  "name": "block-busters",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Play the exported endless Block Busters block puzzle in a local browser.",
+  "scripts": {
+    "start": "node tools/serve-web.mjs",
+    "dev": "node tools/serve-web.mjs",
+    "build:scripts": "node tools/refresh-browser-scripts.mjs",
+    "build:web": "node tools/prepare-web.mjs",
+    "build:branding": "node tools/sync-web-branding.mjs",
+    "test:web": "node --test tests/browser_build.test.mjs tests/web_delivery.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

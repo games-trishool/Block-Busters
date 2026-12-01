@@ -1,0 +1,82 @@
+{
+  "generator": "node tools/bake-reference-panels.mjs",
+  "assets": [
+    {
+      "file": "reference-blue-icon.png",
+      "width": 128,
+      "height": 128,
+      "textureMargin": 16,
+      "bytes": 10270
+    },
+    {
+      "file": "reference-gold-icon.png",
+      "width": 128,
+      "height": 128,
+      "textureMargin": 16,
+      "bytes": 8546
+    },
+    {
+      "file": "reference-blue-stat.png",
+      "width": 512,
+      "height": 192,
+      "textureMargin": 32,
+      "bytes": 13058
+    },
+    {
+      "file": "reference-gold-stat.png",
+      "width": 512,
+      "height": 192,
+      "textureMargin": 32,
+      "bytes": 12576
+    },
+    {
+      "file": "reference-blue-hud.png",
+      "width": 512,
+      "height": 160,
+      "textureMargin": 24,
+      "bytes": 15012
+    },
+    {
+      "file": "reference-gold-hud.png",
+      "width": 512,
+      "height": 160,
+      "textureMargin": 24,
+      "bytes": 20242
+    },
+    {
+      "file": "reference-flow-pill.png",
+      "width": 808,
+      "height": 64,
+      "textureMargin": 0,
+      "bytes": 11047
+    },
+    {
+      "file": "reference-tray.png",
+      "width": 912,
+      "height": 348,
+      "textureMargin": 48,
+      "bytes": 23877
+    },
+    {
+      "file": "reference-blue-slot.png",
+      "width": 260,
+      "height": 264,
+      "textureMargin": 32,
+      "bytes": 15282
+    },
+    {
+      "file": "reference-gold-slot.png",
+      "width": 260,
+      "height": 264,
+      "textureMargin": 32,
+      "bytes": 14751
+    },
+    {
+      "file": "reference-blue-home.png",
+      "width": 808,
+      "height": 116,
+      "textureMargin": 0,
+      "bytes": 17017
+    }
+  ]
+}

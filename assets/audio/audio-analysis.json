@@ -1,0 +1,27 @@
+{
+  "crystal-drift.ogg": {
+    "seconds": 24.0,
+    "bytes": 133233,
+    "peak": 0.7856943011283875,
+    "rms": 0.162892147898674,
+    "clipped_samples": 0,
+    "seam_step": 0.022927045822143555,
+    "derivative_p99": 0.025287926197052002,
+    "derivative_max": 0.05147615075111389,
+    "seam_within_regular_derivative_range": true
+  },
+  "glass-shatter.wav": {
+    "seconds": 0.95,
+    "bytes": 121644,
+    "peak": 0.417144775390625,
+    "rms": 0.06707710027694702,
+    "clipped_samples": 0
+  },
+  "crystal-combo.wav": {
+    "seconds": 1.2,
+    "bytes": 153644,
+    "peak": 0.46368408203125,
+    "rms": 0.0718042403459549,
+    "clipped_samples": 0
+  }
+}

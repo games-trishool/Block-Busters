@@ -1,0 +1,288 @@
+{
+  "source": {
+    "path": "docs/audio/Glass_Break_1s.wav",
+    "provenance": "User-supplied recording, read only and preserved byte-for-byte.",
+    "sha256": "5e68ee380e4775f2c849c199b00b7993a8d0f1d8b9429f0ab7cdce48b80ab7e3",
+    "durationSeconds": 1,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16
+  },
+  "output": {
+    "path": "assets/audio/new-best-celebration.wav",
+    "durationSeconds": 2.96,
+    "sampleRate": 32000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "frames": 94720,
+    "bytes": 378924,
+    "peak": 0.73999023,
+    "peakDbfs": -2.615,
+    "rms": 0.14216017,
+    "rmsDbfs": -16.944,
+    "crestFactorDb": 14.329,
+    "onsetThreshold": 0.001,
+    "onsetMilliseconds": 0.15625,
+    "clippedSamples": 0,
+    "dcMean": [
+      0.0000014337,
+      8.367e-7
+    ],
+    "boundarySamples": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "sha256": "8a4b00fd7f3014a3f7c4bb78d8ae634ab1746aa0c9cc2a4b518e169cb6f47960",
+    "rmsWindows": [
+      {
+        "fromSeconds": 0,
+        "rms": 0.19303196
+      },
+      {
+        "fromSeconds": 0.25,
+        "rms": 0.1936827
+      },
+      {
+        "fromSeconds": 0.5,
+        "rms": 0.21241509
+      },
+      {
+        "fromSeconds": 0.75,
+        "rms": 0.19943882
+      },
+      {
+        "fromSeconds": 1,
+        "rms": 0.21354069
+      },
+      {
+        "fromSeconds": 1.25,
+        "rms": 0.14994668
+      },
+      {
+        "fromSeconds": 1.5,
+        "rms": 0.08589033
+      },
+      {
+        "fromSeconds": 1.75,
+        "rms": 0.05137108
+      },
+      {
+        "fromSeconds": 2,
+        "rms": 0.03358677
+      },
+      {
+        "fromSeconds": 2.25,
+        "rms": 0.01715105
+      },
+      {
+        "fromSeconds": 2.5,
+        "rms": 0.00909627
+      },
+      {
+        "fromSeconds": 2.75,
+        "rms": 0.0025766
+      }
+    ]
+  },
+  "processing": "Original D-major inharmonic glass-bell arpeggio and glints, four soft excerpts from the preserved glass recording, three short stereo crackle pops; 48-tap sinc resampling, quiet early reflections, 28 Hz DC blocker, 2 ms opening fade, 300 ms final fade, linear peak normalization to 0.74. No sustained noise bed, compression, or limiter.",
+  "runtimeGainDb": -10,
+  "musicDuckDb": 4,
+  "events": [
+    {
+      "kind": "crystal_chime",
+      "time": 0,
+      "frequency": 587.3295,
+      "gain": 0.18,
+      "pan": -0.35,
+      "decay": 0.31
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 0.155,
+      "frequency": 880,
+      "gain": 0.18,
+      "pan": 0.35,
+      "decay": 0.31
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 0.315,
+      "frequency": 1174.659,
+      "gain": 0.18,
+      "pan": -0.55,
+      "decay": 0.31
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 0.485,
+      "frequency": 1479.978,
+      "gain": 0.18,
+      "pan": 0.55,
+      "decay": 0.31
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 0.665,
+      "frequency": 1760,
+      "gain": 0.18,
+      "pan": -0.2,
+      "decay": 0.31
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 0.875,
+      "frequency": 2349.318,
+      "gain": 0.18,
+      "pan": 0.25,
+      "decay": 0.31
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 1.09,
+      "frequency": 1174.659,
+      "gain": 0.105,
+      "pan": -0.35,
+      "decay": 0.48
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 1.09,
+      "frequency": 1479.978,
+      "gain": 0.105,
+      "pan": 0.35,
+      "decay": 0.48
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 1.09,
+      "frequency": 1760,
+      "gain": 0.105,
+      "pan": 0,
+      "decay": 0.48
+    },
+    {
+      "kind": "recorded_glass",
+      "time": 0.035,
+      "from": 0.055,
+      "to": 0.25,
+      "speed": 1.07,
+      "gain": 0.13,
+      "swap": false
+    },
+    {
+      "kind": "recorded_glass",
+      "time": 0.555,
+      "from": 0.105,
+      "to": 0.32,
+      "speed": 0.97,
+      "gain": 0.12,
+      "swap": true
+    },
+    {
+      "kind": "recorded_glass",
+      "time": 1.055,
+      "from": 0.17,
+      "to": 0.46,
+      "speed": 1.13,
+      "gain": 0.11,
+      "swap": false
+    },
+    {
+      "kind": "recorded_glass",
+      "time": 1.485,
+      "from": 0.225,
+      "to": 0.47,
+      "speed": 1.05,
+      "gain": 0.065,
+      "swap": true
+    },
+    {
+      "kind": "small_crystal_crackle",
+      "time": 0.075,
+      "gain": 0.065,
+      "pan": -0.65
+    },
+    {
+      "kind": "small_crystal_crackle",
+      "time": 0.555,
+      "gain": 0.062,
+      "pan": 0.65
+    },
+    {
+      "kind": "small_crystal_crackle",
+      "time": 1.075,
+      "gain": 0.073,
+      "pan": 0.05
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 1.31,
+      "frequency": 1760,
+      "gain": 0.036,
+      "pan": -0.7,
+      "decay": 0.15
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 1.435,
+      "frequency": 2349.318,
+      "gain": 0.03312,
+      "pan": 0.7,
+      "decay": 0.15
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 1.56,
+      "frequency": 2959.955,
+      "gain": 0.030239999999999996,
+      "pan": -0.7,
+      "decay": 0.15
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 1.685,
+      "frequency": 3520,
+      "gain": 0.02736,
+      "pan": 0.7,
+      "decay": 0.15
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 1.81,
+      "frequency": 2349.318,
+      "gain": 0.024479999999999995,
+      "pan": -0.7,
+      "decay": 0.15
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 1.935,
+      "frequency": 1760,
+      "gain": 0.021599999999999998,
+      "pan": 0.7,
+      "decay": 0.15
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 2.06,
+      "frequency": 2959.955,
+      "gain": 0.01872,
+      "pan": -0.7,
+      "decay": 0.15
+    },
+    {
+      "kind": "crystal_chime",
+      "time": 2.185,
+      "frequency": 2349.318,
+      "gain": 0.015839999999999996,
+      "pan": 0.7,
+      "decay": 0.15
+    }
+  ]
+}

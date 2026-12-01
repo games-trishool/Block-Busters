@@ -1,0 +1,85 @@
+{
+  "generator": "node tools/bake-neon-ui.mjs",
+  "assets": [
+    {
+      "file": "neon-blue-frame.png",
+      "width": 512,
+      "height": 192,
+      "bytes": 15155,
+      "textureMargin": 32,
+      "glowInset": 8
+    },
+    {
+      "file": "neon-blue-compact.png",
+      "width": 256,
+      "height": 96,
+      "bytes": 5751,
+      "textureMargin": 16,
+      "glowInset": 4
+    },
+    {
+      "file": "neon-gold-frame.png",
+      "width": 512,
+      "height": 192,
+      "bytes": 14452,
+      "textureMargin": 32,
+      "glowInset": 8
+    },
+    {
+      "file": "neon-gold-compact.png",
+      "width": 256,
+      "height": 96,
+      "bytes": 5658,
+      "textureMargin": 16,
+      "glowInset": 4
+    },
+    {
+      "file": "neon-blue-button.png",
+      "width": 512,
+      "height": 192,
+      "bytes": 14668,
+      "textureMargin": 32,
+      "glowInset": 8
+    },
+    {
+      "file": "neon-blue-button-compact.png",
+      "width": 256,
+      "height": 96,
+      "bytes": 5692,
+      "textureMargin": 16,
+      "glowInset": 4
+    },
+    {
+      "file": "neon-gold-button.png",
+      "width": 512,
+      "height": 128,
+      "bytes": 11304,
+      "textureMargin": 32,
+      "glowInset": 8
+    },
+    {
+      "file": "neon-gold-badge.png",
+      "width": 256,
+      "height": 48,
+      "bytes": 4669,
+      "textureMargin": 16,
+      "glowInset": 4
+    },
+    {
+      "file": "neon-gold-cta.png",
+      "width": 808,
+      "height": 176,
+      "bytes": 70626,
+      "textureMargin": 0,
+      "glowInset": 0
+    },
+    {
+      "file": "neon-blue-cta.png",
+      "width": 808,
+      "height": 116,
+      "bytes": 23669,
+      "textureMargin": 0,
+      "glowInset": 0
+    }
+  ]
+}

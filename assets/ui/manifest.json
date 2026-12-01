@@ -1,0 +1,167 @@
+{
+  "generator": "node tools/bake-ui-art.mjs",
+  "assets": [
+    {
+      "file": "background.png",
+      "bytes": 12588,
+      "width": 240,
+      "height": 450
+    },
+    {
+      "file": "glass-421806335-0-0.png",
+      "bytes": 1666,
+      "color": "192440ff",
+      "rgba32": 421806335,
+      "bright": false,
+      "pressed": false,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-691691007-0-0.png",
+      "bytes": 1664,
+      "color": "293a5dff",
+      "rgba32": 691691007,
+      "bright": false,
+      "pressed": false,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-421806335-0-1.png",
+      "bytes": 1685,
+      "color": "192440ff",
+      "rgba32": 421806335,
+      "bright": false,
+      "pressed": true,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-2465588735-1-0.png",
+      "bytes": 1620,
+      "color": "92f5e5ff",
+      "rgba32": 2465588735,
+      "bright": true,
+      "pressed": false,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-3120558591-1-0.png",
+      "bytes": 1535,
+      "color": "b9fff1ff",
+      "rgba32": 3120558591,
+      "bright": true,
+      "pressed": false,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-2465588735-1-1.png",
+      "bytes": 1661,
+      "color": "92f5e5ff",
+      "rgba32": 2465588735,
+      "bright": true,
+      "pressed": true,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-4107899391-1-0.png",
+      "bytes": 1667,
+      "color": "f4d991ff",
+      "rgba32": 4107899391,
+      "bright": true,
+      "pressed": false,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-4293966847-1-0.png",
+      "bytes": 1498,
+      "color": "fff0bbff",
+      "rgba32": 4293966847,
+      "bright": true,
+      "pressed": false,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-3652480255-1-1.png",
+      "bytes": 1740,
+      "color": "d9b46cff",
+      "rgba32": 3652480255,
+      "bright": true,
+      "pressed": true,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-1228613119-0-0.png",
+      "bytes": 1613,
+      "color": "493b25ff",
+      "rgba32": 1228613119,
+      "bright": false,
+      "pressed": false,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-606817279-0-0.png",
+      "bytes": 1666,
+      "color": "242b4bff",
+      "rgba32": 606817279,
+      "bright": false,
+      "pressed": false,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-455756031-0-0.png",
+      "bytes": 1686,
+      "color": "1b2a48ff",
+      "rgba32": 455756031,
+      "bright": false,
+      "pressed": false,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-1077356031-0-0.png",
+      "bytes": 1646,
+      "color": "403725ff",
+      "rgba32": 1077356031,
+      "bright": false,
+      "pressed": false,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-539772415-0-0.png",
+      "bytes": 1654,
+      "color": "202c45ff",
+      "rgba32": 539772415,
+      "bright": false,
+      "pressed": false,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "glass-2722580991-1-0.png",
+      "bytes": 1766,
+      "color": "a24749ff",
+      "rgba32": 2722580991,
+      "bright": true,
+      "pressed": false,
+      "width": 256,
+      "height": 96
+    },
+    {
+      "file": "results-steel.png",
+      "bytes": 1961,
+      "width": 256,
+      "height": 128
+    }
+  ]
+}

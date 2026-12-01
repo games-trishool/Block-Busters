@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="116" viewBox="0 0 180 58">
+<defs><linearGradient id="face" x2="0" y2="1"><stop stop-color="#ff344d"/><stop offset=".5" stop-color="#d40c22"/><stop offset=".51" stop-color="#a70410"/><stop offset="1" stop-color="#620008"/></linearGradient><path id="rim" d="M14 5H166L175 14V44L166 53H14L5 44V14Z"/></defs>
+<use href="#rim" fill="url(#face)" stroke="#ff102d" stroke-opacity=".18" stroke-width="9"/>
+<use href="#rim" fill="none" stroke="#ff3148" stroke-width="4"/>
+<use href="#rim" fill="none" stroke="#fff0e9" stroke-width="1.1"/>
+<path d="M16 9H164L171 16V42L164 49H16L9 42V16Z" fill="none" stroke="#ff8190" stroke-width="1.5"/>
+</svg>

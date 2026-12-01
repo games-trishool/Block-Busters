@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="280" viewBox="0 0 410 140">
+ <defs>
+  <linearGradient id="face" x2=".35" y2="1"><stop stop-color="#063574"/><stop offset=".26" stop-color="#052455"/><stop offset=".56" stop-color="#041535"/><stop offset=".83" stop-color="#06183e"/><stop offset="1" stop-color="#093274"/></linearGradient>
+  <linearGradient id="edge" x2="1" y2=".16"><stop stop-color="#048dff"/><stop offset=".08" stop-color="#e3ffff"/><stop offset=".19" stop-color="#13bcff"/><stop offset=".47" stop-color="#89fbff"/><stop offset=".72" stop-color="#089bff"/><stop offset=".93" stop-color="#e0ffff"/><stop offset="1" stop-color="#078cff"/></linearGradient>
+  <path id="rim" d="M21 8H384L403 27V113L384 132H26L7 113V24Z"/>
+ </defs>
+ <use href="#rim" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#rim" fill="url(#face)" stroke="#0654ff" stroke-opacity=".22" stroke-width="12"/>
+ <path d="M21 8H384L403 27V113L384 132H26L7 113V24Z" fill="url(#face)" stroke="#097cef" stroke-width="6"/>
+ <path d="M21 8H384L403 27V113L384 132H26L7 113V24Z" fill="none" stroke="url(#edge)" stroke-width="2.6"/>
+ <path d="M23 12H382L399 29V111L382 128H28L11 111V26Z" fill="none" stroke="#37cfff" stroke-opacity=".85" stroke-width="1"/>
+</svg>

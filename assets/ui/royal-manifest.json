@@ -1,0 +1,69 @@
+{
+  "generator": "node tools/bake-royal-ui.mjs",
+  "assets": [
+    {
+      "file": "royal-blue-frame.png",
+      "width": 512,
+      "height": 192,
+      "bytes": 13339,
+      "textureMargin": 32,
+      "glowInset": 8
+    },
+    {
+      "file": "royal-blue-compact.png",
+      "width": 256,
+      "height": 96,
+      "bytes": 4941,
+      "textureMargin": 16,
+      "glowInset": 4
+    },
+    {
+      "file": "royal-gold-frame.png",
+      "width": 512,
+      "height": 192,
+      "bytes": 13875,
+      "textureMargin": 32,
+      "glowInset": 8
+    },
+    {
+      "file": "royal-gold-compact.png",
+      "width": 256,
+      "height": 96,
+      "bytes": 5065,
+      "textureMargin": 16,
+      "glowInset": 4
+    },
+    {
+      "file": "royal-blue-button.png",
+      "width": 512,
+      "height": 192,
+      "bytes": 13425,
+      "textureMargin": 32,
+      "glowInset": 8
+    },
+    {
+      "file": "royal-blue-button-compact.png",
+      "width": 256,
+      "height": 96,
+      "bytes": 4894,
+      "textureMargin": 16,
+      "glowInset": 4
+    },
+    {
+      "file": "royal-gold-button.png",
+      "width": 512,
+      "height": 192,
+      "bytes": 11674,
+      "textureMargin": 32,
+      "glowInset": 8
+    },
+    {
+      "file": "royal-gold-badge.png",
+      "width": 256,
+      "height": 48,
+      "bytes": 4279,
+      "textureMargin": 16,
+      "glowInset": 4
+    }
+  ]
+}

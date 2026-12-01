@@ -1,0 +1,63 @@
+{
+  "source": {
+    "path": "docs/audio/Glass_Break_1s.wav",
+    "provenance": "User-supplied Glass_Break_1s.wav; preserved byte-for-byte.",
+    "sha256": "5e68ee380e4775f2c849c199b00b7993a8d0f1d8b9429f0ab7cdce48b80ab7e3",
+    "durationSeconds": 1,
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitsPerSample": 16,
+    "bytes": 192044
+  },
+  "processing": "48-tap Blackman-windowed sinc resampling; delayed lower-pitch recording layers; short edge fades; linear peak normalization to 0.8; PCM16 stereo. No dynamic compression.",
+  "variants": {
+    "single": {
+      "file": "assets/audio/glass-break-single.wav",
+      "frames": 32000,
+      "durationSeconds": 1,
+      "sampleRate": 32000,
+      "channels": 2,
+      "bitsPerSample": 16,
+      "peak": 0.79998779,
+      "peakDbfs": -1.938,
+      "rms": 0.07940257,
+      "rmsDbfs": -22.003,
+      "crestFactorDb": 20.065,
+      "clippedSamples": 0,
+      "bytes": 128044,
+      "sha256": "1990b87e988581798a2b6928e269f7cd84991518924968df7de015dd02ed14e6"
+    },
+    "double": {
+      "file": "assets/audio/glass-break-double.wav",
+      "frames": 35840,
+      "durationSeconds": 1.12,
+      "sampleRate": 32000,
+      "channels": 2,
+      "bitsPerSample": 16,
+      "peak": 0.79998779,
+      "peakDbfs": -1.938,
+      "rms": 0.09150929,
+      "rmsDbfs": -20.771,
+      "crestFactorDb": 18.832,
+      "clippedSamples": 0,
+      "bytes": 143404,
+      "sha256": "71c104cd82b8149ca0a76fb71ca3c38e834803c9df17eda100e7003053f03d1d"
+    },
+    "multi": {
+      "file": "assets/audio/glass-break-multi.wav",
+      "frames": 39040,
+      "durationSeconds": 1.22,
+      "sampleRate": 32000,
+      "channels": 2,
+      "bitsPerSample": 16,
+      "peak": 0.79998779,
+      "peakDbfs": -1.938,
+      "rms": 0.09648419,
+      "rmsDbfs": -20.311,
+      "crestFactorDb": 18.373,
+      "clippedSamples": 0,
+      "bytes": 156204,
+      "sha256": "06b962c79aa7ae0a7e1b1356d1c24f90350691bfd78c95248fff7be449df3682"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+config_version=5
+
+[application]
+
+config/name="Block Busters"
+boot_splash/image="res://assets/ui/neon-title.png"
+boot_splash/bg_color=Color(0.02, 0.035, 0.14, 1)
+config/description="Glossy crystal blocks, glass-shatter clears, and gentle music. An offline endless block puzzle."
+config/version="1.3.0"
+run/main_scene="res://scenes/main.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="BlockBusters"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+run/max_fps=60
+config/icon="res://assets/icon.svg"
+
+[block_busters_ads]
+
+enabled=true
+test_mode=true
+android_app_id=""
+interstitial_unit_id=""
+rewarded_unit_id=""
+under_age_of_consent=false
+
+[display]
+
+window/size/viewport_width=480
+window/size/viewport_height=900
+window/size/window_width_override=480
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/block_busters_ads/plugin.cfg")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.06700000166893005, 0.03500000014901161, 0.12200000137090683, 1.0)
+renderer/textures/default_filters/use_nearest_mipmap_filter=false

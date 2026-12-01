@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="552" viewBox="0 0 480 184">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2=".16">
+      <stop stop-color="#fffbc8"/><stop offset=".07" stop-color="#ffb014"/><stop offset=".16" stop-color="#fffaaa"/><stop offset=".27" stop-color="#a93c08"/><stop offset=".37" stop-color="#ffe17a"/><stop offset=".48" stop-color="#fffbc1"/><stop offset=".58" stop-color="#e17a06"/><stop offset=".7" stop-color="#ffdf72"/><stop offset=".83" stop-color="#a95308"/><stop offset=".91" stop-color="#fffbc0"/><stop offset="1" stop-color="#ed940c"/>
+    </linearGradient>
+    <linearGradient id="cut" x2=".6" y2="1"><stop stop-color="#fff6ba"/><stop offset=".26" stop-color="#e49008"/><stop offset=".5" stop-color="#813406"/><stop offset=".72" stop-color="#ffaf18"/><stop offset="1" stop-color="#fff790"/></linearGradient>
+    <linearGradient id="face" x2=".1" y2="1"><stop stop-color="#1a295f"/><stop offset=".16" stop-color="#081b49"/><stop offset=".55" stop-color="#04102f"/><stop offset=".87" stop-color="#060b29"/><stop offset="1" stop-color="#151c46"/></linearGradient>
+    <linearGradient id="aqua" x2=".8" y2="1"><stop stop-color="#edffff"/><stop offset=".3" stop-color="#00ecff"/><stop offset=".6" stop-color="#0071ed"/><stop offset="1" stop-color="#35187e"/></linearGradient>
+    <linearGradient id="amethyst" x2=".85" y2="1"><stop stop-color="#fff7ff"/><stop offset=".26" stop-color="#f67cff"/><stop offset=".52" stop-color="#ba25f1"/><stop offset="1" stop-color="#3814a1"/></linearGradient>
+    <linearGradient id="rule"><stop stop-color="#1980ff" stop-opacity="0"/><stop offset=".72" stop-color="#17cdff"/><stop offset="1" stop-color="#f0ffff"/></linearGradient>
+    <linearGradient id="divider"><stop stop-color="#ffb734" stop-opacity="0"/><stop offset=".5" stop-color="#ffeca0"/><stop offset="1" stop-color="#ffb734" stop-opacity="0"/></linearGradient>
+    <g id="prism">
+      <path d="M0 -24 5 -13 4 -3 0 0 -5 -5 -6 -14Z" stroke="#d5edff" stroke-width=".45"/>
+      <path d="m0 -24 1 12 -7 -2Z" fill="#fff" opacity=".63"/>
+      <path d="m1 -12 4 -1 -1 10 -4 3Z" fill="#202294" opacity=".52"/>
+      <path d="m-6 -14 7 2 -6 7Z" fill="#fff" opacity=".22"/>
+      <path d="m0 -24 1 12 -1 12m1 -12 4 -1" fill="none" stroke="#e5ffff" stroke-width=".45"/>
+    </g>
+    <g id="fan">
+      <use xlink:href="#prism" fill="url(#amethyst)" transform="translate(-11 0) rotate(-72) scale(.7 1.02)"/>
+      <use xlink:href="#prism" fill="url(#amethyst)" transform="translate(-7 1) rotate(-54) scale(.95 1.12)"/>
+      <use xlink:href="#prism" fill="url(#aqua)" transform="translate(0 0) rotate(-32) scale(1.35 1.48)"/>
+      <use xlink:href="#prism" fill="url(#amethyst)" transform="translate(8 0) rotate(-19) scale(.81 1.04)"/>
+      <use xlink:href="#prism" fill="url(#aqua)" transform="translate(13 1) rotate(5) scale(.57 .88)"/>
+    </g>
+    <g id="stone">
+      <path d="M0 -9 8.4 0 0 9 -8.4 0Z" fill="url(#aqua)" stroke="#bdffff" stroke-width=".7"/>
+      <path d="M0 -9 -1 0 -8.4 0Z" fill="#71ffff"/><path d="M0 -9 4 -2 -.9 0Z" fill="#0398e5"/>
+      <path d="M-.9 0 8.4 0 0 9Z" fill="#123fc6"/><path d="M-.9 0 3 1 0 9Z" fill="#00dbff"/>
+      <path d="M0 -9 -.9 0 0 9M-8.4 0 -.9 0 8.4 0" fill="none" stroke="#eaffff" stroke-width=".55"/>
+    </g>
+    <g id="setting">
+      <path d="M-24 0 -13 -3 0 -15 13 -3 24 0 11 4 0 15 -11 4Z" fill="url(#cut)" stroke="#fff1a0" stroke-width=".8"/>
+      <path d="M0 -12 11 0 0 12 -11 0Z" fill="#825017" stroke="#fff7bc" stroke-width=".8"/>
+      <use xlink:href="#stone" transform="scale(1.1)"/>
+    </g>
+    <g id="wing">
+      <path d="M0 0 -15 -2 -25 -17 -10 -12Z" fill="url(#metal)" stroke="#ffedaa" stroke-width=".6"/>
+      <path d="m-25 -17 14 10 11 7 -10 -12Z" fill="#994201"/><path d="m-25 -17 14 10 -4 5Z" fill="#ffbf20"/>
+    </g>
+    <g id="flare" fill="#fffce4"><path d="M-7 0 -1 -.6 0 -3 .7 -.6 7 0 .7 .6 0 3 -.7 .6Z"/></g>
+  </defs>
+  <use xlink:href="#fan" transform="translate(35 39) rotate(-20) scale(.96)"/>
+  <use xlink:href="#fan" transform="translate(445 39) scale(-.96 .96) rotate(-20)"/>
+  <use xlink:href="#fan" transform="translate(194 33) rotate(-4)"/>
+  <use xlink:href="#fan" transform="translate(286 33) scale(-1 1) rotate(-4)"/>
+  <path d="M41 32H439L462 55V146L438 170H42L18 146V55Z" fill="url(#metal)" stroke="#9e53e5" stroke-opacity=".3" stroke-width="4"/>
+  <path d="M41 32H439L462 55V146L438 170H42L18 146V55Z" fill="url(#metal)" stroke="#fff2af" stroke-width="1"/>
+  <path d="m18 55 4 2 22 -21 -3 -4Zm444 0 -4 2 -22 -21 3 -4ZM18 146l4 -3 23 22 -3 5Zm444 0 -4 -3 -23 22 3 5Z" fill="url(#cut)"/>
+  <path d="M44 37H436L457 58V143L435 165H45L23 143V58Z" fill="#652600" stroke="#fff798" stroke-width="1.2"/>
+  <path d="M45 39H435L455 59V142L434 163H46L25 142V59Z" fill="url(#face)" stroke="#ae6b2a" stroke-width=".9"/>
+  <path d="m42 33 55 0 -7 2 -50 0Zm93 4 11 -3 23 0 -7 2Zm151 -3 63 -1 -9 2Zm97 2 15 -3 24 0 -5 2ZM44 169l13 -2 37 0 -8 2Zm227 -2 28 -2 12 0 -6 2Z" fill="#fffbc7" opacity=".84"/>
+  <use xlink:href="#wing" transform="translate(235 30)"/><use xlink:href="#wing" transform="translate(245 30) scale(-1 1)"/>
+  <use xlink:href="#setting" transform="translate(240 22) scale(1.23)"/>
+  <use xlink:href="#setting" transform="translate(240 168) scale(.93)"/>
+  <use xlink:href="#flare" transform="translate(89 32.4)"/><use xlink:href="#flare" transform="translate(388 168.4)"/>
+  <g transform="translate(0 53)">
+    <path d="M50 0 100 -.9 104 0 100 .9Z" fill="url(#rule)"/><use xlink:href="#stone" transform="translate(116 0) scale(.57)"/>
+    <use xlink:href="#stone" transform="translate(364 0) scale(.57)"/><path d="M50 0 100 -.9 104 0 100 .9Z" fill="url(#rule)" transform="translate(480 0) scale(-1 1)"/>
+  </g>
+  <path d="m132 65 108 -.9 108 .9 -108 .9Z" fill="url(#divider)"/>
+</svg>

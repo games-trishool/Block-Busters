@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>$GODOT_PROJECT_NAME</title>
+$GODOT_HEAD_INCLUDE
+<style>
+* { box-sizing: border-box }
+html, body, canvas { width: 100%; height: 100%; margin: 0; display: block; overflow: hidden }
+body { background: #050923; color: #defaff; font-family: system-ui, sans-serif }
+canvas { outline: none; touch-action: none }
+#loading { position: fixed; inset: 0; display: grid; place-items: center; isolation: isolate;
+  background: #030a28 url("home-background.png") center / cover no-repeat }
+#stage { position: relative; width: min(100%, 64vh); height: 100%; text-align: center;
+  background: radial-gradient(ellipse 24% 42% at 50% -10%, #37cfff66, transparent),
+    url("home-background.png") center / 100% 100% no-repeat }
+#title { position: absolute; width: 91%; bottom: 45%; left: 4.5%; height: auto;
+  filter: drop-shadow(0 3px 8px #130a5b) }
+#meter { position: absolute; top: 59%; left: 0; width: 100%; display: grid; justify-items: center }
+#track { width: 68%; height: clamp(12.6px, 2.52vh, 25.2px); padding: 2px;
+  border: clamp(2px, .35vh, 4px) solid transparent; border-radius: 999px;
+  background: linear-gradient(#070d32, #081f52) padding-box,
+    linear-gradient(#fff8c9, #ffcf50 24%, #9d5111 55%, #ffcf31 83%, #fff1a7) border-box;
+  overflow: hidden; box-shadow: 0 1px 2px #321650, 0 0 8px #eaa83d66 }
+#fill { display: block; position: relative; width: 0; height: 100%; border-radius: inherit;
+  background: repeating-linear-gradient(128deg, transparent 0 10px, #baffff59 11px, transparent 15px 23px),
+    repeating-linear-gradient(50deg, transparent 0 14px, #007ddd66 15px, transparent 24px),
+    linear-gradient(#efffff, #6affff 16%, #00cdff 46%, #0079e6 80%, #42efff);
+  box-shadow: inset 0 0 2px white, 2px 0 5px #fff3a5; transition: width .15s linear }
+#track:not([aria-valuenow]) #fill { width: 34%; animation: glow 1.4s ease-in-out infinite alternate }
+@keyframes glow { from { transform: translateX(0) } to { transform: translateX(194%) } }
+@media (prefers-reduced-motion: reduce) { #track:not([aria-valuenow]) #fill { animation: none; transform: none } }
+#status { margin: 1.1vh 0 0; max-width: 90%; display: flex; align-items: center; gap: .8em;
+  color: #f3fcff; font: italic 600 clamp(14px, 2vh, 22px) system-ui, sans-serif;
+  text-shadow: 0 0 5px #198bff, 0 1px 4px #021039 }
+#status::before, #status::after { content: "◆"; width: 3em; text-align: right; color: #77efff;
+  font-size: .7em; background: linear-gradient(90deg, transparent, #21cfff) left center / 67% 1px no-repeat }
+#status::after { transform: scaleX(-1) }
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0"></canvas>
+<div id="loading">
+ <div id="stage">
+  <img id="title" src="$GODOT_SPLASH" alt="Block Busters">
+  <div id="meter">
+  <div id="track" role="progressbar" aria-label="Loading game" aria-valuemin="0" aria-valuemax="100"><span id="fill"></span></div>
+  <p id="status" role="status">Loading…</p>
+  <noscript>Enable JavaScript to play.</noscript>
+  </div>
+ </div>
+</div>
+<script src="$GODOT_URL"></script>
+<script>
+const loading = document.getElementById('loading');
+const track = document.getElementById('track');
+const fill = document.getElementById('fill');
+const statusText = document.getElementById('status');
+function updateProgress(current, total) {
+  if (total <= 0) return;
+  const fraction = Math.min(current / total, 1);
+  track.setAttribute('aria-valuenow', Math.round(fraction * 100));
+  fill.style.width = (fraction * 100) + '%';
+  if (fraction === 1) statusText.textContent = 'Starting game…';
+}
+async function start() {
+  const missing = Engine.getMissingFeatures({threads: $GODOT_THREADS_ENABLED});
+  if (missing.length) throw new Error('Your browser needs ' + missing.join(', ') + ' to play.');
+  const engine = new Engine($GODOT_CONFIG);
+  await engine.startGame({canvas: document.getElementById('canvas'), onProgress: updateProgress});
+}
+window.addEventListener('block-busters-ready', () => loading.remove(), {once: true});
+start().catch(error => {
+  track.hidden = true;
+  statusText.textContent = String(error);
+});
+</script>
+</body>
+</html>

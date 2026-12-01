@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="864" height="864" viewBox="0 0 432 432">
+  <defs>
+    <linearGradient id="navy" x1=".13" y1="0" x2=".7" y2="1">
+      <stop stop-color="#0b2b58"/><stop offset=".23" stop-color="#071c40"/><stop offset=".69" stop-color="#03102c"/><stop offset="1" stop-color="#081b43"/>
+    </linearGradient>
+    <linearGradient id="blueEdge" x1=".15" y1="0" x2=".7" y2="1">
+      <stop stop-color="#42cfff"/><stop offset=".12" stop-color="#1180df"/><stop offset=".57" stop-color="#104389"/><stop offset="1" stop-color="#2255b0"/>
+    </linearGradient>
+    <g id="cell">
+      <path d="M7 2.5H47L51.5 7V47L47 51.5H7L2.5 47V7Z" fill="url(#navy)" stroke="url(#blueEdge)" stroke-width=".9"/>
+      <path d="M3.7 7.3 7.5 3.5H24" fill="none" stroke="#75dfff" stroke-opacity=".23" stroke-width=".65"/>
+    </g>
+    <g id="row">
+      <use xlink:href="#cell"/><use xlink:href="#cell" x="54"/><use xlink:href="#cell" x="108"/><use xlink:href="#cell" x="162"/>
+      <use xlink:href="#cell" x="216"/><use xlink:href="#cell" x="270"/><use xlink:href="#cell" x="324"/><use xlink:href="#cell" x="378"/>
+    </g>
+  </defs>
+  <rect width="432" height="432" rx="6" fill="#030c22"/>
+    <use xlink:href="#row"/><use xlink:href="#row" y="54"/><use xlink:href="#row" y="108"/><use xlink:href="#row" y="162"/>
+    <use xlink:href="#row" y="216"/><use xlink:href="#row" y="270"/><use xlink:href="#row" y="324"/><use xlink:href="#row" y="378"/>
+</svg>
